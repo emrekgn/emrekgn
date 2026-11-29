@@ -18,3 +18,23 @@ Open to remote backend and technical roles across Europe, MENA, and EMEA regions
 - 🚀 Build & operate: event-driven platforms, GraphQL/gRPC & REST APIs, microservices tuned for millions of events/sec
 - ☁️ Shipping with: Docker, Kubernetes, Terraform, CI/CD, and cloud-native practices
 - 📫 Reach me on [Linkedin](https://www.linkedin.com/in/emre-kagan/) 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emrekgn/emrekgn/refs/heads/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/emrekgn/emrekgn/refs/heads/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emrekgn/emrekgn/refs/heads/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/emrekgn/emrekgn/refs/heads/cards/languages-light.svg" width="400" alt="GitHub stats">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emrekgn/emrekgn/refs/heads/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/emrekgn/emrekgn/refs/heads/cards/weekly-light.svg" width="400" alt="GitHub stats">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emrekgn/emrekgn/refs/heads/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/emrekgn/emrekgn/refs/heads/cards/contributions-light.svg" width="400" alt="GitHub stats">
+</picture>
