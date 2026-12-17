@@ -3,6 +3,7 @@ show: [summary, languages, contributions, weekly]
 count:
   private: true
   orgs: true
+  retroactive: true
 look:
   style: classic
   color: github
